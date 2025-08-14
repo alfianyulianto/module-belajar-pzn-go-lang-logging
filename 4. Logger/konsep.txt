@@ -1,0 +1,4 @@
+** Logger **
+- Logger adalah struct utama pada Logrus untuk melakukan logging
+- Untuk membuat logger, kita bisa menggunakan function New() pada package logrus
+- Dan hasil dari function New() adalah sebuah pointer Logrus

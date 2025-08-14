@@ -1,0 +1,5 @@
+** Membuat Project **
+- go mod init nama_module
+
+** Menambah Library **
+- go get github.com/sirupsen/logrus

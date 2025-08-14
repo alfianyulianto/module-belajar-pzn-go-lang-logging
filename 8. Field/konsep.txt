@@ -1,0 +1,11 @@
+** Field **
+- Saat kita mengirim informasi log, kadang kita ingin menyisipkan sesuaitu pada log tersebut
+- Misal saja, kita ingin menyisipkan siapa yang login di log nya
+- Cara menual kita bisa menambahkan infirmasi di message nya, tapi Logrus menyediakan cara yang lebih baik, yaitu menggunakan fitur Field
+- Dengan fitur Field, kita bisa menambahkan Field tambahan di Informasi Log yang kita kirim
+- Sebelum melakukan logging, kita bisa gunakan function logger.WithField() untuk menambahkan Field yang kita inginkan
+
+** Fields **
+- Atau kita juga bisa langsung memasukan beberapa Field dengan menggunakan Fileds
+- Fields adalah alias untuk map[string]interface{}
+- Caranya kita bisa menggunakan function logger.WithFields()

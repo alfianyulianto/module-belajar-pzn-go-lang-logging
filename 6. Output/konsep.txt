@@ -1,0 +1,4 @@
+** Output **
+- Secara default output tujuan yang kita kirim lewat Logrus adalah ke Console
+- Kadang kita butuh mengubah output tujuan log, misal ke File atau Database
+- Output Logger adalah io.Writer jika kita bisa menggunakan io.Writer dari Go-Lang atau bisa membuat sendiri mengikuti kontrak io.Writer

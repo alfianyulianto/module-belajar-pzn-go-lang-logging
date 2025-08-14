@@ -1,0 +1,5 @@
+** Hook **
+- Hook adalah sebuah Struct yang bisa kita tambahkan ke Logger sebagai Callback yang akan dieksekusi ketika terdapat kejadian log untuk level tertentu
+- Contohnya misal ketika ada log error kita ingin mengirim notifikasi via chat ke programmer, dan lain-lain
+- Kita bisa menambahkan Hook ke logger dengan menggunakan function logger.AddHook()
+- Dan kita juga bisa menambahkan lebih dari satu Hook ke Logger

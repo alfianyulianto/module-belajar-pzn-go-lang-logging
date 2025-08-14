@@ -1,0 +1,15 @@
+** Go-Lang Logging **
+- Menggunakan Go-Lang sebenarnya kita bisa gunakan package log untuk logging
+- Hanya saja fiturnya terbatas, oleh karena itu kebanyakan programmer tidak menggunakannya
+- Pada kelas ini kita tidak akan menggunakan package log di Go-Lang untuk belajar logging
+
+** Logging Library **
+- https://github.com/sirupsen/logrus
+- https://github.com/uber-go/zap
+- https://github.com/rs/zerolog
+
+** Logrus **
+
+- Pada kelas ini kita akan menggunakan logrus
+- Logrus adalah library logging untuk golang yang saat ini paling popular
+- https://github.com/sirupsen/logrus

@@ -1,0 +1,6 @@
+** Entry **
+- Entry adalah sebuh Struct representasi dari log yang kita kirim menggunakan Logrus Logger
+- Setiap log yang kita kirim, maka akan dibuatkan object Entry
+- Contohnya ketika kita membuat Formatter sendiri, maka parameter yang kita dapat untuk melakukan formating bukanlah string message, melainkan object Entry
+- https://github.com/sirupsen/logrus/blob/master/entry.go
+- Untuk membaut entry kita bisa menggunakan loggrus.NewEntry()

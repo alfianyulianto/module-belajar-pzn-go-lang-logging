@@ -1,0 +1,5 @@
+** Singleton **
+- Logrus sendiri memiliki singleton object untuk Logger, sehingga kita tidak perlu membuat objcet logger sendiri sebenarnya
+- Namun artinya, jika kita ubah data logger singleton tersebut, maka secara otomatis yang menggunkan logger tersebut akan berubah
+- Secara default logger singleton yang ada di logrus menggunakan TextFormater dan info level
+- cara menggunakan logger singleton kita bisa langsung menggunakan package logrus nya saja
